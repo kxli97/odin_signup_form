@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="left-half">
+        <div id="background-image">
+            <img src="images/green_leaves.png"></img>
+        </div>
+        <div id="logo">
+            <img id="logo-img" src="images/odin-logo.png"></img>
+            <div id="logo-text">ODIN</div>
+        </div>
+    </div>
+
+    <div class="right-half">
+        <div id="form-description">
+            <p>
+                This is not a real online service! You know you need something like this in your life to help you realize tyour deepest dreams. Sign up now to get started.
+            </p>
+            <p>
+                You know you want to.
+            </p>
+        </div>
+        <div id="form-body">
+            <h5>Let's do this!</h5>
+            <form action="example.com/path" method="post">
+                <div class="form-grid">
+                    <div class="form-item">
+                        <label for="first_name">First Name</label>
+                        <input type="text" id="first_name">
+                    </div>
+
+                    <div class="form-item">
+                        <label for="last_name">Last Name</label>
+                        <input type="text" id="last_name">
+                    </div>
+
+                    <div class="form-item">
+                        <label for="email">Email</label>
+                        <input type="email" id="email">
+                    </div>
+
+                    <div class="form-item">
+                        <label for="phone_number">Phone Number</label>
+                        <input type="text" id="phone_number" length="10">
+                    </div>
+
+                    <div class="form-item">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" minlength="16">
+                    </div>
+
+                    <div class="form-item">
+                        <label for="confirm_password">Confirm Password</label>
+                        <input type="password" id="confirm_password" minlength="16">
+                    </div>
+
+                </div>
+
+            </form>
+        </div>
+        <div id="right-bottom">
+            <button type="submit">Create Account</button>
+            <div id="login-cta">Already have an account? <a href="login.html">Log in</aa></div>
+        </div>
+
+    </div>
+</body>
+<script src = "signup_form.js"></script>
+</html>
